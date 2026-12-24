@@ -1,0 +1,15 @@
+Clock-gated netlist: If you want to simulate the clock-gated netlist instead, 
+change $::env(SYN_NET_DIR) to $::env(SYN_CG_NET_DIR).
+
+
+
+cd ~/Documents/lab2-master
+source setup.csh
+cd simulation/
+vsim -do ../scripts/sim_syn.tcl
+
+Using run_sim_syn.sh:
+chmod +x scripts/run_sim_syn.sh
+cd scripts/
+./run_sim_syn.sh              # runs riscv_basic
+./run_sim_syn.sh riscv_fibo   # runs riscv_fibo

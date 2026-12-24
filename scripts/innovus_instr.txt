@@ -1,0 +1,5 @@
+source scripts/init.tcl
+source scripts/mmmc.tcl
+source scripts/pnr.tcl
+
+(To reopen it in a future Innovus session, just run restoreDesign $::env(PNR_DIR)/riscv_core.enc.dat riscv_core.)

@@ -1,0 +1,4 @@
+Instructions pour le script de sim_beh
+chmod +x run_test.sh  
+cd scripts
+./run_test.sh    

@@ -1,0 +1,4 @@
+Instructions pour le script de sim_pc
+cd scripts
+chmod +x run_pc.sh
+./run_pc.sh

@@ -1,0 +1,4 @@
+Instructions pour le script de sim_rf
+cd scripts
+chmod +x run_rf.sh
+./run_rf.sh

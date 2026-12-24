@@ -1,0 +1,4 @@
+cd ~/Documents/lab2-master
+source setup.csh
+cd implementation/
+genus -f ../scripts/syn_cg.tcl -log $SYN_CG_LOG_DIR/riscv_core_cg.log

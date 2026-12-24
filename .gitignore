@@ -1,0 +1,51 @@
+# Cadence / Innovus / Genus / Voltus / PVS generated outputs
+.cadence/
+.GenusRestruct_innovus.log/
+.rs_*
+innovus_temp_*/
+scheduling_file.cts.*
+timingReports/
+voltus_*
+rc_model.bin
+/riscv_core
+/riscv_core.dat/
+*.cmd
+*.cmdlog
+*.log
+*.rpt
+*.rpt.old
+*.old
+
+# Synthesized constraints & implementation outputs (netlists, PnR DBs, reports)
+constraints/*.syn*.sdc
+implementation/fv/
+implementation/pnr/
+implementation/syn/
+implementation/atpg/
+
+# Simulation & ModelSim generated outputs
+work/
+*/work/
+transcript
+modelsim.ini
+*.vcd
+*.wlf
+*.saif
+*.mti
+simulation/wlft*
+simulation/etch*
+simulation/tcl_stacktrace.txt
+simulation/bookmarks.do
+simulation/*.gz
+simulation/*.slk
+simulation/*.mem
+simulation/beh/
+simulation/syn/
+simulation/pnr/
+
+# GHDL / misc build & backup artifacts
+*.o
+*.exe
+*.ghw
+*.cf
+*.bak
